@@ -3,4 +3,5 @@ We constructed an Screen Content Image Compression Dataset (SDU_SCICD10K), encom
 
 The dataset can be downloaded here.
 
-MPGA https://mega.nz/file/G6xDwYiZ#l9XW-1AvyXi9ZSEWyNnrRh9cz6fPaEXJDL0nJdqUW4M
+https://pan.baidu.com/s/1S_AYKfvEqXfD3ds2xH-FGw?pwd=SDU1 提取码: SDU1 
+
